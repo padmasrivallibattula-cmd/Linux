@@ -33,10 +33,7 @@ File management commands are used to create, view, copy, move, rename, and delet
 | `rm -f file.txt` | Forces file deletion without confirmation |
 | `rmdir folder1` | Removes an empty directory |
 | `rm -r folder1` | Removes a directory and its contents |
-| `rm -ri folder1` | Asks for confirmation while deleting recursively |
-
-**Warning:** The `rm` command can permanently delete files. Always check the file or directory name before running it. Avoid using `rm -rf` unless you fully understand its effects.
-|---|---|
+| `rm -ri folder1` | Asks for confirmation while deleting recursively ||---|---|
 | `file file.txt` | Identifies the file type |
 | `stat file.txt` | Displays detailed file information |
 | `wc file.txt` | Displays line, word, and byte counts |
